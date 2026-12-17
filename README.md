@@ -9,9 +9,11 @@ Rakit adalah halaman promosi untuk ruang belajar kreatif berbasis proyek. Pengun
 - Penjelasan proses belajar dalam tiga tahap.
 - Tautan kontak melalui email.
 
-## Menjalankan
+## Akses halaman
 
-Buka `index.html` langsung di browser. Proyek ini tidak memerlukan instalasi dependensi atau proses build.
+Buka halaman Rakit melalui GitHub Pages:
+
+<https://isflaze.github.io/Web-Programming-Week-5-CSS/>
 
 ## Berkas
 
